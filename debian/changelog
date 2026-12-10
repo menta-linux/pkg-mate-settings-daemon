@@ -1,3 +1,10 @@
+mate-settings-daemon (1.29.2-1menta2) unstable; urgency=medium
+
+  * Add the night light (color) plugin from upstream pull request 456.
+  * Build-Depend on libxcb-randr0-dev.
+
+ -- Menta Linux <packages@menta-linux.invalid>  Thu, 10 Dec 2026 00:40:00 +0000
+
 mate-settings-daemon (1.29.1+git20261118.e39a109-1menta1) unstable; urgency=medium
 
   * Menta Linux build of upstream master at commit e39a109 (2026-11-18,
